@@ -1,0 +1,13 @@
+/* 发送按钮改为蓝色 */
+#chat-submit {
+    background-color: #1a73e8 !important;
+}
+
+#chat-submit:hover {
+    background-color: #1558b0 !important;
+}
+
+/* 隐藏新建对话按钮 */
+#new-chat-button {
+    display: none !important;
+}
